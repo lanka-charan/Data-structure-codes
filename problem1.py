@@ -1,0 +1,12 @@
+with open("profile.txt","w+") as fp:
+    fp.write("python programming")
+    fp.seek(0)
+    print(fp.read())
+    fp.seek(5)
+    print(fp.read())
+    print(fp.tell())
+    fp.seek(0)
+    print(fp.read())
+    fp.seek(6)
+    print(fp.read())
+    print(fp.tell())
